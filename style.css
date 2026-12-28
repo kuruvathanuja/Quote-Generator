@@ -1,0 +1,123 @@
+
+:root {
+    --ink: #1d1d1f;
+    --muted: #6b6b70;
+    --line: #e3e3e6;
+    --bg: #f4f5fa;
+    --accent: #4f46e5;
+    --ok: #2e7d32;
+    --bad: #c62828;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+    max-width: 760px;
+    margin: 50px auto;
+    padding: 30px 20px 48px;
+}
+
+h1 {
+    margin: 0 0 25px;
+    font-size: 2.2rem;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 35px;
+    font-size: 1.4rem;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    min-height: 48px;
+    padding: 0 25px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--accent);
+    color: white;
+    font: 600 1rem/1.2 inherit;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.quote {
+    margin: 0 0 8px;
+    padding: 30px 25px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.quote blockquote {
+    margin: 0;
+    font-size: 1.4rem;
+    font-style: italic;
+}
+
+.quote figcaption {
+    margin-top: 15px;
+    color: var(--muted);
+    text-align: right;
+}
+
+.quote figcaption::before {
+    content: "- ";
+}
+
+#message {
+    color: var(--bad);
+    text-align: center;
+}
+
+#history {
+    padding-left: 25px;
+}
+
+#history li {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+#history li small {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .quote blockquote {
+        font-size: 1.15rem;
+    }
+}
